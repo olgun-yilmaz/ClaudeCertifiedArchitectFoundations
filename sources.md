@@ -11,6 +11,7 @@
 1. ❓ [Claude Certification Guide - Mock Exam (Medium)](https://claudecertificationguide.com/mock-exam)
 2. ❓ [CertSafari Mock Exam (Medium)](https://www.certsafari.com/anthropic/quiz/claude-certified-architect)
 3. ⁉️ [Cyberskill Mock Exam (Extra Hard-Recommended before exam)](https://ccaf.cyberskill.world/)
+4. ❓ [AICertExams - Diagnostic Practice Test](https://aicertexams.com/claude-certification)
 
 ---
 
